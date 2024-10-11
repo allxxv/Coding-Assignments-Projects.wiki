@@ -39,4 +39,6 @@ I had created a conditional statement that only worked for the two inner arcs, b
 <img width="1415" alt="Screenshot 2024-10-11 at 12 23 31 AM" src="https://github.com/user-attachments/assets/12f2befa-d939-48fa-9f51-1b215b5a6d76">
 <img width="1410" alt="Screenshot 2024-10-11 at 12 59 48 AM" src="https://github.com/user-attachments/assets/55f1927e-c389-413c-b4b6-f4b6b13ce860">
 
+<img width="1225" alt="Screenshot 2024-10-11 at 3 17 34 AM" src="https://github.com/user-attachments/assets/904bf3ad-1f3f-4778-95c3-6b3ec81f1acd">
+
 [Link to draft collection](https://editor.p5js.org/allxxv/collections/aLdaj70nW)
