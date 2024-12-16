@@ -16,7 +16,7 @@ I made a few significant changes as I continued working on my project. I added m
 <img width="1009" alt="Screenshot 2024-12-16 at 3 59 04 AM" src="https://github.com/user-attachments/assets/d3ca2f86-86da-4a1c-83bf-18ae72cf4e1a" />
 
 # Results
-Overall, I really enjoyed working on this final project because I created a project that carries out the functions and interactions I had hoped for. This final project was truly special to me because as it incorporates both my original artwork as well as art or assets that reflect my interests and enhance my creativity. Reflecting on where I had started in terms of my knowledge of P5js and Unity at the beginning of the year to what I know now has made me feel confident in my ability to further explore coding and 3D rendering in order to express myself artistically and showcase visually fun and interactive artwork that I wouldn't have imagined being capable of creating at the beginning of this semester. 
+Overall, I really enjoyed working on this final project because I created video capture art that carries out the functions and interactions I had hoped for. This final project was truly special to me because it incorporates both my original artwork as well as art or assets that reflect my interests and enhance my creativity. Reflecting on where I had started in terms of my knowledge of P5JS and Unity at the beginning of the year to what I know now has made me feel confident in my ability to further explore coding and 3D rendering in order to express myself artistically and showcase visually fun and interactive artwork that I wouldn't have imagined being capable of creating at the beginning of this semester. 
 
 # References
 ### 3D Assets
