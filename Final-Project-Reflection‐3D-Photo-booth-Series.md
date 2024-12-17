@@ -20,49 +20,49 @@ Overall, I really enjoyed working on this final project because I created video 
 
 # References
 ### 3D Assets
-“Anemone Flower V1 3D Model.” Free3D. Accessed December 16, 2024. https://free3d.com/3d-model/anemone-flower-v1--764792.html. 
+1. “Anemone Flower V1 3D Model.” Free3D. Accessed December 16, 2024. https://free3d.com/3d-model/anemone-flower-v1--764792.html. 
 
-“Polygon - Sampler Pack: 3D Environments.” Unity Asset Store. Accessed December 16, 2024. 
-https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-207048. 
+2. “Polygon - Sampler Pack: 3D Environments.” Unity Asset Store. Accessed December 16, 2024. 
+3. https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-207048. 
 
-“Simple Boids (Flocks of Birds, Fish and Insects): 3d Animals.” Unity Asset Store. Accessed December 16, 2024. https://assetstore.unity.com/packages/3d/characters/animals/simple-boids-flocks-of-birds-fish-and-insects-164188. 
+4. “Simple Boids (Flocks of Birds, Fish and Insects): 3d Animals.” Unity Asset Store. Accessed December 16, 2024. https://assetstore.unity.com/packages/3d/characters/animals/simple-boids-flocks-of-birds-fish-and-insects-164188. 
 
-“Underwater Life Deluxe: Characters.” Unity Asset Store. Accessed December 16, 2024. https://assetstore.unity.com/packages/3d/characters/animals/fish/underwater-life-deluxe-115733. 
+5. “Underwater Life Deluxe: Characters.” Unity Asset Store. Accessed December 16, 2024. https://assetstore.unity.com/packages/3d/characters/animals/fish/underwater-life-deluxe-115733. 
 
 ### P5js and Coding References
 “Createbutton.” createButton. Accessed December 13, 2024. https://p5js.org/reference/p5/createButton/. 
 
-“Filter.” filter. Accessed December 16, 2024. https://p5js.org/reference/p5/filter/. 
+1. “Filter.” filter. Accessed December 16, 2024. https://p5js.org/reference/p5/filter/. 
 
-“Kaleidoscope.” p5.js. Accessed December 16, 2024. https://p5js.org/examples/repetition-kaleidoscope/. 
+2. “Kaleidoscope.” p5.js. Accessed December 16, 2024. https://p5js.org/examples/repetition-kaleidoscope/. 
 
-“Lights, Camera, Materials.” p5.js. Accessed December 13, 2024. https://p5js.org/tutorials/lights-camera-materials/. 
+3. “Lights, Camera, Materials.” p5.js. Accessed December 13, 2024. https://p5js.org/tutorials/lights-camera-materials/. 
 
-“Loadmodel.” loadModel. Accessed December 13, 2024. https://p5js.org/reference/p5/loadModel/. 
+4. “Loadmodel.” loadModel. Accessed December 13, 2024. https://p5js.org/reference/p5/loadModel/. 
 
-“Materials.” p5.js. Accessed December 16, 2024. https://p5js.org/examples/3d-materials/. 
+5. “Materials.” p5.js. Accessed December 16, 2024. https://p5js.org/examples/3d-materials/. 
 
-“ML5 - A Friendly Machine Learning Library for the Web.” Reference. Accessed December 13, 2024. https://docs.ml5js.org/#/reference/facemesh. 
+6. “ML5 - A Friendly Machine Learning Library for the Web.” Reference. Accessed December 13, 2024. https://docs.ml5js.org/#/reference/facemesh. 
 
-“Panorama.” panorama. Accessed December 13, 2024. https://p5js.org/reference/p5/panorama/. 
+7. “Panorama.” panorama. Accessed December 13, 2024. https://p5js.org/reference/p5/panorama/. 
 
-“Tint.” tint. Accessed December 16, 2024. https://p5js.org/reference/p5/tint/. 
+8. “Tint.” tint. Accessed December 16, 2024. https://p5js.org/reference/p5/tint/. 
 
-Vira, Patt. “P5.Js Coding Tutorial | Spherical Cube.” YouTube, March 20, 2024. https://www.youtube.com/watch?v=tRU_MtSzDBk. 
+9. Vira, Patt. “P5.Js Coding Tutorial | Spherical Cube.” YouTube, March 20, 2024. https://www.youtube.com/watch?v=tRU_MtSzDBk. 
 
-YouTube. Accessed December 16, 2024. https://www.youtube.com/watch?v=cxppa6dNzxE&ab_channel=xinxin. 
+10. Shiffman, Daniel.[18.4: Texture - WebGL and p5.js Tutorial](https://www.youtube.com/watch?v=O1mYw-3Wl_Q&ab_channel=TheCodingTrain)
 
-YouTube. Accessed December 16, 2024. https://www.youtube.com/watch?v=O1mYw-3Wl_Q&ab_channel=TheCodingTrain. 
+11. “8.3 Switch Statement - Changing Scenes! - P5.Js Tutorial.” Published. YouTube, October 20, 2020. https://www.youtube.com/watch?v=cxppa6dNzxE&ab_channel=xinxin. Accessed December 16, 2024. https://www.youtube.com/watch? v=cxppa6dNzxE&ab_channel=xinxin.  
 
 ### Research & Inspiration
 
-“Facial Weaponization Suite.” Zach Blas, February 22, 2024. http://zachblas.info/works/facial-weaponization-suite/. 
+1.“Facial Weaponization Suite.” Zach Blas, February 22, 2024. http://zachblas.info/works/facial-weaponization-suite/. 
 
-Iamag. “Real Time Face Tracking and Mapping Projection.” IAMAG Inspiration, November 26, 2014. https://www.iamag.co/real-time-face-tracking-and-mapping-projection/. 
+2. Iamag. “Real Time Face Tracking and Mapping Projection.” IAMAG Inspiration, November 26, 2014. https://www.iamag.co/real-time-face-tracking-and-mapping-projection/. 
 
-Iamag. “Real Time Face Tracking and Mapping Projection.” IAMAG Inspiration, November 26, 2014. https://www.iamag.co/real-time-face-tracking-and-mapping-projection/. 
+3. Iamag. “Real Time Face Tracking and Mapping Projection.” IAMAG Inspiration, November 26, 2014. https://www.iamag.co/real-time-face-tracking-and-mapping-projection/. 
 
-“Transparency Display by Rafael Lozano-Hemmer.” bitforms gallery. Accessed December 16, 2024. https://bitforms.art/artwork/transparency-display. 
+4. “Transparency Display by Rafael Lozano-Hemmer.” bitforms gallery. Accessed December 16, 2024. https://bitforms.art/artwork/transparency-display. 
 
 
 ## Sketches and Other Process Documentation
